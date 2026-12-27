@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>大武山美術館 DAWU MOUNTAIN ART MUSEUM｜AI 建築概念與虛擬策展模擬</title>
+<meta name="description" content="大武山美術館 DAWU MOUNTAIN ART MUSEUM：山與海之間的地景美術館 AI 建築概念與虛擬策展模擬計畫。概念渲染、3D 量體模型與 B1–3F 樓層平面。">
+<meta property="og:title" content="大武山美術館 DAWU MOUNTAIN ART MUSEUM">
+<meta property="og:description" content="AI 建築概念與虛擬策展模擬計畫">
+<meta property="og:image" content="assets/renders/hero_sunrise_aerial.jpg">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500;600&family=Noto+Sans+TC:wght@300;400;500;700&family=Noto+Serif+TC:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="assets/renders/hero_sunrise_aerial.webp" type="image/webp">
+<link rel="stylesheet" href="css/style.css">
+<script src="js/site-config.js"></script>
+<script type="module" src="https://cdn.jsdelivr.net/npm/@google/model-viewer@4.0.0/dist/model-viewer.min.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要內容</a>
+
+<div class="notice" role="note">
+  <span class="notice-dot" aria-hidden="true"></span>
+  <span><strong data-cfg="PROJECT_STATUS_ZH">AI 建築概念與虛擬策展模擬計畫</strong>　本站所有建築圖像皆為概念視覺模擬，並非已興建或已動工之實體建築。</span>
+</div>
+
+<header class="nav" id="nav">
+  <a class="brand" href="#top" aria-label="回到頁首">
+    <span class="brand-mark" aria-hidden="true"></span>
+    <span class="brand-text">
+      <span class="brand-zh" data-cfg="MUSEUM_NAME_ZH">大武山美術館</span>
+      <span class="brand-en" data-cfg="MUSEUM_NAME_EN">DAWU MOUNTAIN ART MUSEUM</span>
+    </span>
+  </a>
+  <nav class="nav-links" id="navLinks" aria-label="主要導覽">
+    <a href="#exhibitions">展覽預告</a>
+    <a href="#architecture">建築空間</a>
+    <a href="#model">3D 模型</a>
+    <a href="#floors">樓層平面</a>
+    <a href="#sculpture">雕塑園區</a>
+    <a href="#visit">基地與參觀概念</a>
+  </nav>
+  <div class="nav-side">
+    <span class="tag-working" data-cfg="MUSEUM_SUBTITLE_ZH">屏東・山與海地景建築計畫</span>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="navLinks" aria-label="開啟選單"><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="main">
+<!-- ================= HERO ================= -->
+<section class="hero" id="top">
+  <picture class="hero-media">
+    <source srcset="assets/renders/hero_sunrise_aerial.webp" type="image/webp">
+    <img src="assets/renders/hero_sunrise_aerial.jpg" width="1280" height="720" alt="日出鳥瞰概念渲染：白色雙曲面屋頂的地景美術館坐落於綠丘之上，前方為開放廣場與雕塑園區，遠方為大武山" fetchpriority="high">
+  </picture>
+  <div class="hero-shade" aria-hidden="true"></div>
+  <div class="hero-inner">
+    <p class="hero-kicker"><span data-cfg="MUSEUM_NAME_ZH">大武山美術館</span><span class="hero-kicker-sub" data-cfg="MUSEUM_SUBTITLE_ZH">屏東・山與海地景建築計畫</span></p>
+    <h1 class="hero-title">山與海之間，<br>為 AI 時代而生的<br class="br-m">地景美術館</h1>
+    <p class="hero-en">A landscape museum between mountain and sea, imagined for the age of AI.</p>
+    <div class="hero-actions">
+      <a class="btn btn-light" href="#floors">瀏覽樓層平面</a>
+      <a class="btn btn-ghost" href="#model">旋轉 3D 模型</a>
+    </div>
+  </div>
+  <p class="hero-caption">概念視覺模擬 · 定案版日出鳥瞰</p>
+  <dl class="hero-stats">
+    <div><dt>4 層空間</dt><dd>B1–3F</dd></div>
+    <div><dt>雙曲面屋頂</dt><dd>約 18 m</dd></div>
+    <div><dt>擴大基地</dt><dd>約 140 × 110 m</dd></div>
+    <div><dt>戶外雕塑園區</dt><dd>4 組雕塑聚落</dd></div>
+  </dl>
+</section>
+
+<!-- ================= INTRO ================= -->
+<section class="intro wrap">
+  <div class="intro-grid">
+    <h2 class="intro-lead">一座從屏東平原緩緩隆起的綠丘，丘頂露出白色流動的曲面屋頂，面向大武山。</h2>
+    <div class="intro-body">
+      <p>本計畫以札哈・哈迪德式的流動曲線語彙，重新想像一座位於屏東鹽埔、國立屏北高中南側台糖彭厝農場農地上的虛擬美術館。建築下層以地形堆疊的方式埋入覆土綠丘，形成免深開挖的「假地下室」暗空間；上層則以大面曲面玻璃朝東，迎接大武山的晨光。</p>
+      <p>網站以真實當代美術館官網的形式，呈現這個仍在發展中的概念：虛擬策展預覽、五個視角的建築概念渲染、可互動旋轉的 3D 量體模型，以及 B1 至 3F 的建築平面圖。</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= EXHIBITIONS ================= -->
+<section class="section wrap" id="exhibitions">
+  <header class="sec-head">
+    <h2>展覽預告</h2>
+    <p class="sec-en">Exhibitions — Concept Preview</p>
+    <p class="sec-note">以下為虛擬策展預覽，展期與內容尚未確定。</p>
+  </header>
+  <div class="ex-list">
+    <article class="ex">
+      <div class="ex-media">
+        <picture><source srcset="assets/renders/view3_sculpture_park_morning.webp" type="image/webp"><img src="assets/renders/view3_sculpture_park_morning.jpg" width="1280" height="720" loading="lazy" alt="雕塑園區樹蔭步道概念渲染"></picture>
+        <span class="badge">虛擬策展預覽</span>
+      </div>
+      <div class="ex-body">
+        <p class="ex-place">戶外雕塑園區 · 主草坡聚落</p>
+        <h3>《預言》<span>戶外地景雕塑群</span></h3>
+        <p>將創作者曾國正的雕塑作品《預言》置於緩坡草地與樹蔭之間，與其他石雕、流線金屬和不鏽鋼作品組成可親近、可繞行、可坐下觀看的地景雕塑群。</p>
+        <dl class="ex-meta"><div><dt>類型</dt><dd>戶外常設構想</dd></div><div><dt>展期</dt><dd>籌備中</dd></div></dl>
+      </div>
+    </article>
+    <article class="ex ex-rev">
+      <div class="ex-media ex-dark" aria-hidden="true">
+        <div class="dark-room"><span>B1-1</span></div>
+        <span class="badge">虛擬策展預覽</span>
+      </div>
+      <div class="ex-body">
+        <p class="ex-place">B1 覆土底層 · B1-1 大型沉浸投影黑盒主廳</p>
+        <h3>《懸浮的棲居》<span>暗空間光影特展</span></h3>
+        <p>在覆土綠丘包覆、完全隔絕自然光的黑盒主廳中，以大型沉浸投影與聲光裝置展開關於棲居、記憶與懸浮的空間經驗。</p>
+        <dl class="ex-meta"><div><dt>類型</dt><dd>沉浸式特展構想</dd></div><div><dt>展期</dt><dd>籌備中</dd></div></dl>
+      </div>
+    </article>
+    <article class="ex">
+      <div class="ex-media">
+        <picture><source srcset="assets/renders/view2_east_pond_dawu_dusk.webp" type="image/webp"><img src="assets/renders/view2_east_pond_dawu_dusk.jpg" width="1280" height="720" loading="lazy" alt="東側生態水池與大武山暮色倒影概念渲染"></picture>
+        <span class="badge">虛擬策展預覽</span>
+      </div>
+      <div class="ex-body">
+        <p class="ex-place">3F · 3F-1 天空展廳 C</p>
+        <h3>《凝形・自然》<span>AI 時代感官轉譯展</span></h3>
+        <p>在面向大武山的全高曲面玻璃天空展廳中，思考自然形態如何經由 AI 轉譯為影像、聲音與空間，讓山景本身成為展覽的一部分。</p>
+        <dl class="ex-meta"><div><dt>類型</dt><dd>主題展構想</dd></div><div><dt>展期</dt><dd>籌備中</dd></div></dl>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- ================= ARCHITECTURE ================= -->
+<section class="section section-alt" id="architecture">
+  <div class="wrap">
+    <header class="sec-head">
+      <h2>建築空間</h2>
+      <p class="sec-en">Architecture — Five Concept Views</p>
+      <p class="sec-note">五張建築概念渲染圖，皆為概念視覺模擬。點選任一張可全螢幕檢視。</p>
+    </header>
+
+    <div class="arch-concept">
+      <div><h3>流動的白色曲面</h3><p>保留約 18 m 高的雙曲面屋頂，曲線從綠丘基座延伸而出，如山勢般起伏。</p></div>
+      <div><h3>地形堆疊的綠丘</h3><p>整體地勢溫和墊高約一層，下層空間埋入覆土丘體，形成被動降溫的假地下室。</p></div>
+      <div><h3>開放的入口廣場</h3><p>主入口前設置大開放廣場，平緩銜接樹蔭步道、休憩座椅與雕塑聚落。</p></div>
+    </div>
+
+    <div class="gallery" id="gallery">
+      <button class="g-item g-feature" data-index="0">
+        <picture><source srcset="assets/renders/hero_sunrise_aerial.webp" type="image/webp"><img src="assets/renders/hero_sunrise_aerial.jpg" width="1280" height="720" loading="lazy" alt="定案日出鳥瞰概念渲染"></picture>
+        <span class="g-cap"><span class="g-no">01</span><span>定案日出鳥瞰<small>18 m 白色雙曲面屋頂、溫和墊高的綠丘、主入口大開放廣場與四組雕塑聚落</small></span></span>
+      </button>
+      <button class="g-item" data-index="1">
+        <picture><source srcset="assets/renders/aerial_roads_parking.webp" type="image/webp"><img src="assets/renders/aerial_roads_parking.jpg" width="1280" height="720" loading="lazy" alt="全區道路與停車配置空拍概念渲染"></picture>
+        <span class="g-cap"><span class="g-no">02</span><span>全區道路與停車配置<small>12 m 莒光路、屏北路一段、生態訪客停車場與後勤車道</small></span></span>
+      </button>
+      <button class="g-item" data-index="2">
+        <picture><source srcset="assets/renders/view1_entrance_plaza_sunset.webp" type="image/webp"><img src="assets/renders/view1_entrance_plaza_sunset.jpg" width="1280" height="720" loading="lazy" alt="主入口開放廣場夕陽人視概念渲染"></picture>
+        <span class="g-cap"><span class="g-no">03</span><span>視角一 · 主入口開放廣場<small>夕陽人視，仰望白色雙曲面迎賓大拱</small></span></span>
+      </button>
+      <button class="g-item" data-index="3">
+        <picture><source srcset="assets/renders/view2_east_pond_dawu_dusk.webp" type="image/webp"><img src="assets/renders/view2_east_pond_dawu_dusk.jpg" width="1280" height="720" loading="lazy" alt="東側生態水池與大武山暮色倒影概念渲染"></picture>
+        <span class="g-cap"><span class="g-no">04</span><span>視角二 · 東側生態水池<small>藍調暮色中，曲面玻璃立面倒映於水面，遠方為大武山</small></span></span>
+      </button>
+      <button class="g-item" data-index="4">
+        <picture><source srcset="assets/renders/view3_sculpture_park_morning.webp" type="image/webp"><img src="assets/renders/view3_sculpture_park_morning.jpg" width="1280" height="720" loading="lazy" alt="雕塑園區樹蔭步道晨光概念渲染"></picture>
+        <span class="g-cap"><span class="g-no">05</span><span>視角三 · 雕塑園區樹蔭步道<small>清晨人視，石雕、流線金屬與玻璃裝置散布於林蔭之間</small></span></span>
+      </button>
+    </div>
+    <p class="fineprint">註：全區道路與停車配置空拍為概念示意，學校、道路與基地的精確相對位置以 A-00 全區基地配置圖為準。</p>
+  </div>
+</section>
+
+<!-- ================= 3D MODEL ================= -->
+<section class="section wrap" id="model">
+  <header class="sec-head">
+    <h2>3D 建築模型</h2>
+    <p class="sec-en">Interactive 3D Massing</p>
+    <p class="sec-note">四層綠丘量體模型，包含覆土綠丘、白色雙曲面屋頂、入口廣場、莒光路、停車場、生態水池與雕塑聚落。此為概念量體，非施工模型。</p>
+  </header>
+  <div class="viewer-shell">
+    <model-viewer id="mv"
+      src="assets/models/pingtung_zaha_museum_4F.glb"
+      alt="大武山美術館四層綠丘量體 3D 模型"
+      camera-controls
+      touch-action="pan-y"
+      shadow-intensity="0.9"
+      shadow-softness="0.8"
+      exposure="1.05"
+      environment-image="neutral"
+      camera-orbit="-40deg 62deg 230m"
+      min-camera-orbit="auto 5deg 60m"
+      max-camera-orbit="auto 88deg 520m"
+      interpolation-decay="120"
+      loading="lazy"
+      reveal="auto">
+      <div class="mv-poster" slot="poster">
+        <span class="mv-spinner" aria-hidden="true"></span>
+        <span>載入 3D 模型中…</span>
+      </div>
+      <div class="mv-progress" slot="progress-bar"></div>
+    </model-viewer>
+    <div class="viewer-bar">
+      <div class="view-presets" role="group" aria-label="預設鏡頭視角">
+        <button data-orbit="-40deg 62deg 230m" class="is-active">日出鳥瞰</button>
+        <button data-orbit="-80deg 74deg 220m">入口廣場</button>
+        <button data-orbit="75deg 66deg 220m">東側大武山</button>
+        <button data-orbit="0deg 8deg 260m">全景俯視</button>
+      </div>
+      <div class="view-tools">
+        <button id="rotateBtn" aria-pressed="false">自動旋轉：關</button>
+        <button id="resetBtn">重設視角</button>
+        <a class="dl" href="assets/models/pingtung_zaha_museum_4F.glb" download>下載 .glb</a>
+      </div>
+    </div>
+  </div>
+  <ul class="viewer-help">
+    <li><b>旋轉</b>滑鼠拖曳或單指拖曳</li>
+    <li><b>縮放</b>滾輪或雙指捏合</li>
+    <li><b>平移</b>右鍵拖曳或雙指拖曳</li>
+  </ul>
+</section>
+
+<!-- ================= FLOORS ================= -->
+<section class="section section-alt" id="floors">
+  <div class="wrap">
+    <header class="sec-head">
+      <h2>樓層平面</h2>
+      <p class="sec-en">Floor Plans &amp; Spaces · B1–3F</p>
+      <p class="sec-note">切換樓層檢視平面圖與各展廳編號、用途。點選平面圖可放大。</p>
+    </header>
+
+    <div class="floor-tabs" role="tablist" aria-label="樓層選擇" id="floorTabs"></div>
+    <div class="floor-panel" id="floorPanel"></div>
+
+    <div class="section-cut">
+      <h3>四層高度關係</h3>
+      <ol class="cut-stack">
+        <li><span class="cut-lv">3F</span><span class="cut-name">天空展廳層</span><span class="cut-h">層高約 4.5–5 m</span></li>
+        <li><span class="cut-lv">2F</span><span class="cut-name">主展覽層</span><span class="cut-h">層高約 4.5 m</span></li>
+        <li><span class="cut-lv">1F</span><span class="cut-name">廣場主入口層</span><span class="cut-h">層高約 5 m</span></li>
+        <li class="cut-b1"><span class="cut-lv">B1</span><span class="cut-name">覆土底層（假地下室）</span><span class="cut-h">層高約 4.5–5 m</span></li>
+      </ol>
+      <p class="fineprint">自 1F 廣場往上三層合計約 14.5 m，加上雙曲面屋頂，屋脊維持約 18 m；B1 位於墊高的覆土綠丘內。尺寸皆為概念尺度，非施工圖。</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SCULPTURE ================= -->
+<section class="section wrap" id="sculpture">
+  <header class="sec-head">
+    <h2>雕塑園區</h2>
+    <p class="sec-en">Sculpture Park</p>
+  </header>
+  <div class="sculp-grid">
+    <figure class="sculp-fig">
+      <picture><source srcset="assets/renders/view3_sculpture_park_morning.webp" type="image/webp"><img src="assets/renders/view3_sculpture_park_morning.jpg" width="1280" height="720" loading="lazy" alt="雕塑園區樹蔭步道晨光概念渲染"></picture>
+      <figcaption>概念視覺模擬 · 雕塑園區樹蔭步道晨光</figcaption>
+    </figure>
+    <div class="sculp-text">
+      <p class="sculp-lead">雕塑不是排成一列被觀看，而是散落在草坡、樹蔭與水岸之間，讓人可以走近、坐下、停留。</p>
+      <p>四組有機雕塑聚落沿著緩坡綠丘展開，以彎曲的石板步道串連。大樹提供樹蔭，弧形木石座椅與可席地而坐的活動草坪，讓園區成為可以散步、休憩與親近作品的地方。</p>
+      <ul class="clusters">
+        <li><span class="cl-no">聚落一</span><div><b>主草坡石雕聚落</b><p>《預言》等大型雕塑裝置區，位於西側主草坡。</p></div></li>
+        <li><span class="cl-no">聚落二</span><div><b>樹蔭林間區</b><p>北側樹林之間的雕塑與林蔭步道。</p></div></li>
+        <li><span class="cl-no">聚落三</span><div><b>水岸互動區</b><p>東側生態水池畔的水岸拱形雕塑與倒影。</p></div></li>
+        <li><span class="cl-no">聚落四</span><div><b>南側活動草坪區</b><p>流線金屬雕塑與可席地而坐的開放草坪。</p></div></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ================= VISIT / SITE ================= -->
+<section class="section section-dark" id="visit">
+  <div class="wrap">
+    <header class="sec-head">
+      <h2>基地與參觀概念</h2>
+      <p class="sec-en">Site &amp; Visit — Concept</p>
+    </header>
+    <div class="visit-grid">
+      <figure class="visit-plan">
+        <button class="plan-zoom" data-plan="assets/plans/plan_00_site_masterplan.png" data-title="A-00 全區基地配置圖">
+          <picture><source srcset="assets/plans/plan_00_site_masterplan.webp" type="image/webp"><img src="assets/plans/plan_00_site_masterplan.png" width="2400" height="1600" loading="lazy" alt="A-00 全區基地配置圖"></picture>
+          <span class="zoom-hint">點選放大</span>
+        </button>
+        <figcaption>A-00 全區基地配置圖（概念示意，非施工圖）</figcaption>
+      </figure>
+      <div class="visit-info">
+        <dl class="info-list">
+          <div><dt>構想基地</dt><dd>屏東縣鹽埔鄉彭厝村，台糖彭厝農場農地，位於國立屏北高中南側／西南側，避開學校北側的鹽埔淨水廠。</dd></div>
+          <div><dt>周邊道路</dt><dd>西側臨 12 m 寬莒光路，北側鄰接屏北路一段。</dd></div>
+          <div><dt>停車與後勤</dt><dd>訪客生態停車場沿莒光路側翼配置，含小客車與遊覽車格；服務車道與作品卸貨口設於西側，通往 B1-3 典藏庫房，與步行雕塑園區分流。</dd></div>
+          <div><dt>景觀朝向</dt><dd>東側曲面玻璃與生態水池面向大武山方向（東／東南）。</dd></div>
+          <div><dt>開放時間與票務</dt><dd>本館為虛擬概念計畫，尚無實體開放時間與票務資訊。</dd></div>
+        </dl>
+        <a class="btn btn-light" href="https://www.google.com/maps/search/?api=1&amp;query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E9%B9%BD%E5%9F%94%E9%84%89%E8%8B%A3%E5%85%89%E8%B7%AF168%E8%99%9F" target="_blank" rel="noopener">在 Google 地圖查看周邊位置</a>
+        <p class="fineprint">地圖定位為國立屏北高中（莒光路 168 號）周邊，僅供辨識基地相對位置。</p>
+
+        <h3 class="green-title">綠建築構想</h3>
+        <ul class="green-list">
+          <li><b>覆土被動降溫</b>綠丘覆土包覆 B1 與部分 1F，以土壤隔熱降低空調負荷。</li>
+          <li><b>雨水回收</b>屋頂集水導入 B1-4 雨水回收蓄水池，並供應生態水池。</li>
+          <li><b>面向大武山的採光</b>東側大面曲面玻璃引入自然光與山景，減少日間照明需求。</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-grid">
+    <div>
+      <p class="footer-name" data-cfg="MUSEUM_NAME_ZH">大武山美術館</p>
+      <p class="footer-sub" data-cfg="MUSEUM_SUBTITLE_ZH">屏東・山與海地景建築計畫</p>
+      <p class="footer-en" data-cfg="MUSEUM_NAME_EN">DAWU MOUNTAIN ART MUSEUM</p>
+    </div>
+    <div class="footer-note">
+      <p>本網站為 <strong data-cfg="PROJECT_STATUS_ZH">AI 建築概念與虛擬策展模擬計畫</strong>（<span data-cfg="PROJECT_STATUS_EN">AI Concept &amp; Virtual Museum Simulation</span>）展示網站。所有建築渲染圖、平面圖與 3D 模型皆為概念視覺模擬，非施工圖，亦不代表任何已核定或已動工之建設。</p>
+      <p class="footer-credit"><span data-cfg="CREATOR_EN">TSENG KUO-CHENG</span>｜<span data-cfg="CREATOR_ZH">曾國正</span>・<span data-cfg="CREATOR_LAB">AI藝術創新實驗室</span></p>
+      <p class="footer-rename">若需更換館名，只需修改 <code>js/site-config.js</code> 中的 <code>MUSEUM_NAME_ZH</code>、<code>MUSEUM_SUBTITLE_ZH</code>、<code>MUSEUM_NAME_EN</code>。</p>
+    </div>
+  </div>
+</footer>
+
+<!-- Lightbox -->
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="圖片檢視" hidden>
+  <button class="lb-close" id="lbClose" aria-label="關閉">✕</button>
+  <button class="lb-nav lb-prev" id="lbPrev" aria-label="上一張">‹</button>
+  <figure class="lb-fig">
+    <img id="lbImg" alt="">
+    <figcaption id="lbCap"></figcaption>
+  </figure>
+  <button class="lb-nav lb-next" id="lbNext" aria-label="下一張">›</button>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
