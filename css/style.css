@@ -301,3 +301,27 @@ body.lb-open{overflow:hidden}
   html{scroll-behavior:auto}
   *,*::before,*::after{transition:none !important;animation:none !important}
 }
+
+/* ---------- 3D 互動走逛入口 ---------- */
+.nav-links a.nav-walk{font-weight:500}
+.btn-dark{background:var(--ink,#0d0d0d);color:#fff;border-color:var(--ink,#0d0d0d)}
+.btn-dark:hover{background:transparent;color:var(--ink,#0d0d0d)}
+.btn-line{background:transparent;color:var(--ink,#0d0d0d);border-color:var(--ink,#0d0d0d)}
+.btn-line:hover{background:var(--ink,#0d0d0d);color:#fff}
+.walk-launch{display:grid;grid-template-columns:1.35fr 1fr;border:1px solid var(--ink,#0d0d0d);background:#fff}
+.walk-launch-media{position:relative;display:block;overflow:hidden;min-height:320px;background:#111}
+.walk-launch-media img{width:100%;height:100%;object-fit:cover;display:block;filter:grayscale(.15);transition:transform .8s ease,filter .4s}
+.walk-launch-media:hover img{transform:scale(1.03);filter:none}
+.walk-launch-badge{position:absolute;left:16px;top:16px;border:1px solid rgba(255,255,255,.8);color:#fff;padding:4px 10px;font-size:11px;letter-spacing:.22em;background:rgba(0,0,0,.25)}
+.walk-launch-body{padding:clamp(22px,3vw,44px);display:flex;flex-direction:column;justify-content:center;border-left:1px solid var(--ink,#0d0d0d)}
+.walk-launch-kicker{margin:0 0 10px;font-size:12px;letter-spacing:.2em;color:#555}
+.walk-launch-body h3{margin:0 0 18px;font-family:"Noto Serif TC",serif;font-weight:500;font-size:clamp(22px,2.4vw,32px);letter-spacing:.08em}
+.walk-launch-list{list-style:none;margin:0 0 26px;padding:0;border-top:1px solid #ddd}
+.walk-launch-list li{padding:10px 0;border-bottom:1px solid #ddd;font-size:14px;line-height:1.7;color:#333}
+.walk-launch-list b{display:inline-block;min-width:6.5em;font-weight:500;color:#0d0d0d}
+.walk-launch-actions{display:flex;gap:12px;flex-wrap:wrap}
+@media (max-width:860px){
+  .walk-launch{grid-template-columns:1fr}
+  .walk-launch-body{border-left:0;border-top:1px solid var(--ink,#0d0d0d)}
+  .walk-launch-media{min-height:220px;aspect-ratio:16/9}
+}

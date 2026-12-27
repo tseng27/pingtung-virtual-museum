@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, maximum-scale=1">
+<title>白色山丘｜3D 互動走逛｜大武山美術館</title>
+<meta name="description" content="大武山美術館 3D 互動走逛：以第一人稱走進白色山丘美術館，或環繞建築鳥瞰，並透過導覽地圖前往 B1 至 3F 各展廳與戶外雕塑園區。">
+<meta name="theme-color" content="#0d0d0d">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Inter:wght@300;400;500;600&family=Noto+Sans+TC:wght@300;400;500;700&family=Noto+Serif+TC:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/walk.css">
+<script src="js/site-config.js"></script>
+<script type="importmap">
+{
+  "imports": {
+    "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+    "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+  }
+}
+</script>
+</head>
+<body class="walk-body is-landing">
+<div id="stage" aria-hidden="true"></div>
+<div class="fallback" id="fallback" aria-hidden="true"></div>
+
+<!-- Loading -->
+<div class="loader" id="loader" role="status" aria-live="polite">
+  <div class="loader-card">
+    <p class="loader-kicker">3D MUSEUM WALK</p>
+    <p class="loader-title">白色山丘｜3D 互動走逛</p>
+    <div class="loader-bar"><span id="loaderFill"></span></div>
+    <p class="loader-pct" id="loaderPct">載入 3D 模型中… 0%</p>
+  </div>
+</div>
+
+<!-- Landing -->
+<section class="landing" id="landing" aria-label="3D 走逛首頁">
+  <header class="landing-top">
+    <a class="brand" href="index.html" aria-label="回到官網首頁">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <span class="brand-text">
+        <span class="brand-zh" data-cfg="MUSEUM_NAME_ZH">大武山美術館</span>
+        <span class="brand-en" data-cfg="MUSEUM_NAME_EN">DAWU MOUNTAIN ART MUSEUM</span>
+      </span>
+    </a>
+    <div class="landing-top-actions">
+      <button class="pill" id="landMapBtn" type="button">導覽地圖</button>
+      <button class="pill" id="landLightBtn" type="button" data-light-toggle>暮色</button>
+      <a class="pill" href="index.html">返回官網</a>
+    </div>
+  </header>
+  <div class="landing-main">
+    <p class="landing-kicker">3D MUSEUM WALK · <span data-cfg="MUSEUM_NAME_ZH">大武山美術館</span></p>
+    <h1 class="landing-title">白色山丘<span class="landing-sep">｜</span><br class="br-m">3D 互動走逛</h1>
+    <p class="landing-sub">從覆土綠丘、主入口廣場走進挑高大廳，沿斜向坡道登上 2F 展廳與面向大武山的 3F 天空展廳。</p>
+    <div class="landing-actions">
+      <button class="btn btn-light" id="enterWalkBtn" type="button" disabled>走進美術館</button>
+      <button class="btn btn-ghost" id="enterOrbitBtn" type="button" disabled>環繞建築</button>
+    </div>
+  </div>
+  <p class="landing-note"><span data-cfg="PROJECT_STATUS_ZH">AI 建築概念與虛擬策展模擬計畫</span> · 3D 量體為概念模型，非施工模型</p>
+</section>
+
+<!-- HUD -->
+<div class="hud" id="hud" hidden>
+  <div class="hud-tl">
+    <a class="brand brand-hud" href="index.html" aria-label="回到官網首頁">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <span class="brand-text">
+        <span class="brand-zh" data-cfg="MUSEUM_NAME_ZH">大武山美術館</span>
+        <span class="brand-en" data-cfg="MUSEUM_NAME_EN">DAWU MOUNTAIN ART MUSEUM</span>
+      </span>
+    </a>
+    <div class="loc-chip" id="locChip"><span class="loc-dot" aria-hidden="true"></span><span id="locText">戶外 · 主入口大開放廣場</span></div>
+  </div>
+
+  <div class="hud-tr" role="toolbar" aria-label="走逛控制">
+    <button class="pill" id="mapBtn" type="button">導覽地圖</button>
+    <button class="pill" id="modeBtn" type="button">環繞建築</button>
+    <button class="pill" id="lightBtn" type="button" data-light-toggle>切換至暮色</button>
+    <button class="pill pill-icon" id="helpBtn" type="button" aria-label="操作說明">?</button>
+    <button class="pill pill-icon" id="fsBtn" type="button" aria-label="全螢幕">⛶</button>
+  </div>
+
+  <div class="floors" id="floorSel" role="group" aria-label="樓層選擇">
+    <button type="button" data-floor="3F">3F</button>
+    <button type="button" data-floor="2F">2F</button>
+    <button type="button" data-floor="1F">1F</button>
+    <button type="button" data-floor="B1">B1</button>
+    <button type="button" data-floor="OUT">戶外</button>
+  </div>
+
+  <div class="joystick" id="joystick" aria-label="虛擬搖桿" role="application">
+    <span class="joy-knob" id="joyKnob"></span>
+  </div>
+
+  <div class="hud-bc">
+    <button class="pill stop-btn" id="stopBtn" type="button" hidden>停止帶路</button>
+    <p class="hint" id="hintBar">WASD 移動 · 拖曳環視 · Shift 快走</p>
+  </div>
+
+  <button class="pill quick-map" id="quickMapBtn" type="button" aria-label="開啟導覽地圖">
+    <span class="qm-ico" aria-hidden="true">⌖</span><span>導覽地圖</span>
+  </button>
+
+  <button class="btn btn-light orbit-back" id="orbitBackBtn" type="button" hidden>返回步行</button>
+</div>
+
+<!-- Guide map -->
+<div class="modal" id="mapModal" role="dialog" aria-modal="true" aria-labelledby="mapTitle" hidden>
+  <div class="modal-card map-card">
+    <button class="modal-close" type="button" data-close aria-label="關閉">✕</button>
+    <h2 id="mapTitle">導覽地圖</h2>
+    <p class="modal-sub">點選目的地，沿步道與垂直動線自動帶路前往；移動搖桿或按方向鍵即可隨時接手。</p>
+    <div class="map-grid">
+      <div class="map-figure">
+        <svg id="mapSvg" viewBox="0 0 320 250" role="img" aria-label="基地與樓層示意導覽圖"></svg>
+        <div class="map-tabs" role="tablist" aria-label="地圖樓層">
+          <button type="button" data-maplv="OUT" class="is-active">全區</button>
+          <button type="button" data-maplv="B1">B1</button>
+          <button type="button" data-maplv="1F">1F</button>
+          <button type="button" data-maplv="2F">2F</button>
+          <button type="button" data-maplv="3F">3F</button>
+        </div>
+      </div>
+      <div class="map-list" id="mapList"></div>
+    </div>
+  </div>
+</div>
+
+<!-- Help -->
+<div class="modal" id="helpModal" role="dialog" aria-modal="true" aria-labelledby="helpTitle" hidden>
+  <div class="modal-card help-card">
+    <button class="modal-close" type="button" data-close aria-label="關閉">✕</button>
+    <h2 id="helpTitle">操作說明</h2>
+    <div class="help-cols">
+      <div>
+        <h3>手機／平板</h3>
+        <ul>
+          <li><b>移動</b>左下角虛擬搖桿，往前推即前進。</li>
+          <li><b>環視</b>在畫面上滑動。</li>
+          <li><b>帶路</b>開啟「導覽地圖」點選目的地，自動前往；觸碰搖桿即接手。</li>
+          <li><b>環繞</b>單指拖曳旋轉，雙指捏合縮放。</li>
+        </ul>
+      </div>
+      <div>
+        <h3>電腦</h3>
+        <ul>
+          <li><b>移動</b>W A S D 或方向鍵；Shift 快走。</li>
+          <li><b>環視</b>按住滑鼠拖曳。</li>
+          <li><b>樓層</b>右側樓層鈕或導覽地圖切換 B1／1F／2F／3F。</li>
+          <li><b>環繞</b>拖曳環繞、滾輪縮放、右鍵平移。</li>
+          <li><b>停止帶路</b>按 Esc 或「停止帶路」。</li>
+        </ul>
+      </div>
+    </div>
+    <p class="modal-sub">「切換至暮色」可在日間與暮色燈光之間切換；暮色時室內展廳會亮起暖光。</p>
+  </div>
+</div>
+
+<noscript><p style="color:#fff;padding:20px">此 3D 走逛需要啟用 JavaScript。</p></noscript>
+<script type="module" src="js/walk.js"></script>
+</body>
+</html>
