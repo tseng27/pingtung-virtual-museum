@@ -1,4 +1,4 @@
-# 大武山美術館 DAWU MOUNTAIN ART MUSEUM
+# 白色山丘美術館 WHITE HILL ART MUSEUM
 
 AI 建築概念與虛擬策展模擬計畫（AI Concept & Virtual Museum Simulation）展示網站。
 所有建築渲染圖、平面圖與 3D 模型皆為概念視覺模擬，非施工圖，亦不代表已核定或已動工之建設。

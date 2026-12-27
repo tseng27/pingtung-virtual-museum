@@ -8,7 +8,7 @@ import { GLTFLoader } from "three/addons/loaders/GLTFLoader.js";
 import { OrbitControls } from "three/addons/controls/OrbitControls.js";
 
 const CFG = window.MUSEUM_CONFIG || {};
-const NAME_ZH = CFG.MUSEUM_NAME_ZH || "大武山美術館";
+const NAME_ZH = CFG.MUSEUM_NAME_ZH || "白色山丘美術館";
 const NAME_EN = CFG.MUSEUM_NAME_EN || "";
 
 document.querySelectorAll("[data-cfg]").forEach((el) => {

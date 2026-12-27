@@ -7,9 +7,9 @@
  * ============================================================
  */
 window.MUSEUM_CONFIG = {
-  MUSEUM_NAME_ZH: "大武山美術館",
+  MUSEUM_NAME_ZH: "白色山丘美術館",
   MUSEUM_SUBTITLE_ZH: "屏東・山與海地景建築計畫",
-  MUSEUM_NAME_EN: "DAWU MOUNTAIN ART MUSEUM",
+  MUSEUM_NAME_EN: "WHITE HILL ART MUSEUM",
 
   // 誠實標示：本站為 AI 建築概念與虛擬策展模擬
   PROJECT_STATUS_ZH: "AI 建築概念與虛擬策展模擬計畫",
