@@ -217,15 +217,16 @@
       alt="白色山丘美術館四層綠丘量體 3D 模型"
       camera-controls
       touch-action="pan-y"
-      shadow-intensity="0.9"
-      shadow-softness="0.8"
-      exposure="1.05"
+      shadow-intensity="1.15"
+      shadow-softness="0.65"
+      exposure="0.90"
+      tone-mapping="aces"
       environment-image="neutral"
-      camera-orbit="-40deg 62deg 230m"
-      min-camera-orbit="auto 5deg 60m"
-      max-camera-orbit="auto 88deg 520m"
+      camera-orbit="-38deg 65deg 108%"
+      camera-target="auto auto auto"
+      field-of-view="32deg"
       interpolation-decay="120"
-      loading="lazy"
+      loading="eager"
       reveal="auto">
       <div class="mv-poster" slot="poster">
         <span class="mv-spinner" aria-hidden="true"></span>
@@ -235,10 +236,10 @@
     </model-viewer>
     <div class="viewer-bar">
       <div class="view-presets" role="group" aria-label="預設鏡頭視角">
-        <button data-orbit="-40deg 62deg 230m" class="is-active">日出鳥瞰</button>
-        <button data-orbit="-80deg 74deg 220m">入口廣場</button>
-        <button data-orbit="75deg 66deg 220m">東側大武山</button>
-        <button data-orbit="0deg 8deg 260m">全景俯視</button>
+        <button data-orbit="-38deg 65deg 108%" class="is-active">日出鳥瞰</button>
+        <button data-orbit="-18deg 78deg 92%">入口廣場</button>
+        <button data-orbit="78deg 68deg 105%">東側大武山</button>
+        <button data-orbit="0deg 14deg 118%">全景俯視</button>
       </div>
       <div class="view-tools">
         <button id="rotateBtn" aria-pressed="false">自動旋轉：關</button>

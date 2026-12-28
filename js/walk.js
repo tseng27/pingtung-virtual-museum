@@ -394,6 +394,20 @@ new GLTFLoader().load(MODEL_URL, (gltf) => {
     if (OBSTACLE_RE.test(label)) obstacles.push(m);
     if (HOLLOW_RE.test(m.name)) buildRoomShell(m);
   });
+  // 自動縮放：Seed3D 等 AI 生成模型多為正規化 1–2 m 尺度，換算成實際約 95 m 跨度並貼齊地面 y = 0
+  {
+    const box0 = new THREE.Box3().setFromObject(modelRoot);
+    const size0 = box0.getSize(new THREE.Vector3());
+    const span0 = Math.max(size0.x, size0.z);
+    if (span0 > 0 && span0 < 50) modelRoot.scale.multiplyScalar(95.7 / span0);
+    modelRoot.updateMatrixWorld(true);
+    const box1 = new THREE.Box3().setFromObject(modelRoot);
+    const c = box1.getCenter(new THREE.Vector3());
+    modelRoot.position.x -= c.x;
+    modelRoot.position.z -= c.z;
+    modelRoot.position.y -= box1.min.y;
+    modelRoot.updateMatrixWorld(true);
+  }
   scene.add(modelRoot);
   setProgress(1, "準備完成");
   onModelReady();
